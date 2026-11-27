@@ -1,4 +1,4 @@
-# Otniel
+# Otniel Sitepu
 
 Physics graduate (IPB University) working on computational materials physics: first-principles methods, the tooling around them, and checking that the numbers can be trusted.
 
