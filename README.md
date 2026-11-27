@@ -27,8 +27,11 @@ My undergraduate thesis used DFT (Quantum ESPRESSO) to study a Ti₂CO₂/MoS₂
 
 ## Toolbox
 **DFT Software:** Quantum ESPRESSO, CP2K, ORCA, DFTK.jl.
+
 **Languages:** Python, Fortran (learning), C++ (embedded).
+
 **Analysis and ML:** NumPy, pandas, scikit-learn, PostgreSQL.
+
 **Embedded and data pipeline:** Arduino Uno, ESP32/ESP8266, MQTT, Node-RED, InfluxDB, Grafana.
 
 ## Open to
