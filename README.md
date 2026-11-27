@@ -22,14 +22,14 @@ My undergraduate thesis used DFT (Quantum ESPRESSO) to study a Ti₂CO₂/MoS₂
 - [esp32-soil-moisture-node](https://github.com/otnielxs/esp32-soil-moisture-node): calibrated capacitive sensing through MQTT, Node-RED, InfluxDB and Grafana, with irrigation state-machine logic.
 
 ## Currently
-- Exploring graduate study in condensed matter physics, with interest in methods beyond DFT and AIMD
-- Learning Fortran
+- Exploring graduate study in condensed matter physics, with interest in methods beyond DFT and AIMD.
+- Learning Fortran.
 
 ## Toolbox
-**Electronic structure:** Quantum ESPRESSO, CP2K, ORCA, DFTK.jl
-**Languages:** Python, Fortran (learning), C++ (embedded)
-**Analysis and ML:** NumPy, pandas, scikit-learn
-**Embedded and data pipeline:** Arduino Uno, ESP32/ESP8266, MQTT, Node-RED, InfluxDB, Grafana
+**DFT Software:** Quantum ESPRESSO, CP2K, ORCA, DFTK.jl.
+**Languages:** Python, Fortran (learning), C++ (embedded).
+**Analysis and ML:** NumPy, pandas, scikit-learn, PostgreSQL.
+**Embedded and data pipeline:** Arduino Uno, ESP32/ESP8266, MQTT, Node-RED, InfluxDB, Grafana.
 
 ## Open to
 R&D positions in materials / computational science, and graduate study opportunities.
